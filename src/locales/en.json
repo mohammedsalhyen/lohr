@@ -1,0 +1,139 @@
+{
+  "meta": { "title": "Libyan Organization for Human Rights", "description": "A Libyan human rights organization working since 2011 on monitoring, documentation and legal advocacy." },
+  "brand": { "name": "Libyan Organization for Human Rights", "tagline": "Your right, your rights, your freedom" },
+  "nav": { "about": "About", "work": "Our work", "journey": "Our journey", "initiatives": "Initiatives", "contact": "Contact", "menu": "Menu", "close": "Close", "skip": "Skip to content", "switch": "العربية" },
+  "hero": {
+    "title": "People first, and the law protects everyone",
+    "lead": "An officially registered Libyan human rights organization, working since 2011 for a state of law and institutions where human dignity and rights are upheld without discrimination.",
+    "primary": "File a complaint or contact us",
+    "secondary": "See our journey",
+    "caption": "First preparatory conference on the military justice institution",
+    "facts": [
+      { "value": "2011", "label": "Year founded" },
+      { "value": "15+", "label": "Years of rights and field work" },
+      { "value": "Benghazi", "label": "Headquarters" }
+    ]
+  },
+  "event": {
+    "upcoming": "National dialogue session for Human Rights Day",
+    "past": "From our events: a national dialogue session on Human Rights Day",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "inDays_one": "In {{count}} day",
+    "inDays_other": "In {{count}} days",
+    "date": "10 December 2026",
+    "title": "Human Rights in Libya",
+    "subtitle": "From legal commitment to national responsibility and the rule of law",
+    "motto": "Human rights are a national responsibility",
+    "organizer": "Organized by the Libyan Organization for Human Rights",
+    "sponsor": "Under the patronage of the Diwan of the Libyan House of Representatives",
+    "background": "The session opens a responsible institutional and legal dialogue on the state of human rights in Libya, how far legal commitments translate into practice, and the role of legislative, judicial, executive and security institutions and civil society in strengthening the rule of law, ensuring accountability and establishing equal citizenship.",
+    "axesTitle": "Session themes",
+    "axes": [
+      { "title": "National and international legal framework", "text": "Protecting human rights and their complementarity with international humanitarian law." },
+      { "title": "Legislation and international obligations", "text": "How well national legislation aligns with international obligations, how to put them into effect, and the duty of state institutions to protect rights and freedoms." },
+      { "title": "Rule of law and accountability", "text": "Guarantees of oversight, accountability and justice, ending impunity, and reparation and redress for victims of violations." },
+      { "title": "Institutional division and the security sector", "text": "The effect of political and institutional division on human rights protection, and the role of the security sector in respecting rights and applying the law." },
+      { "title": "National partnership", "text": "Mechanisms of institutional cooperation to build a lasting system for protecting human rights and equal citizenship." }
+    ],
+    "outcomesTitle": "Intended outcomes",
+    "outcomes": [
+      "Actionable, trackable legal and legislative recommendations",
+      "National priorities for strengthening human rights protection",
+      "Support for aligning national law with international obligations",
+      "Closer cooperation between the House of Representatives, state institutions and civil society",
+      "Lasting institutional mechanisms to protect rights and freedoms"
+    ]
+  },
+  "about": {
+    "title": "Who we are",
+    "p1": "A Libyan human rights organization officially registered since 2011, guided by the principles of human dignity, justice, equality and respect for fundamental rights and freedoms.",
+    "p2": "Throughout its journey the organization has monitored and documented violations, followed humanitarian cases, held conferences, seminars and national dialogues, and helped spread legal and human rights awareness.",
+    "p3": "It also works to deepen cooperation with national institutions and regional and international rights bodies, and to help develop legislation and public policy.",
+    "chairRole": "President of the organization",
+    "chairName": "Counsellor Hanan Al-Sharif",
+    "visionTitle": "Our vision",
+    "vision": "Libya as a state of law and institutions, where human dignity is protected, rights and freedoms are respected, and justice and equality before the law are realized.",
+    "missionTitle": "Our mission",
+    "mission": "To protect human rights and advance fundamental freedoms through monitoring, documentation, awareness and legal advocacy, by building national and international partnerships and helping develop the legislative and rights framework.",
+    "principlesTitle": "Our principles",
+    "principles": ["Human dignity", "Justice", "Equality", "Rule of law", "Independence", "Responsibility", "Transparency"]
+  },
+  "work": {
+    "title": "Areas of work",
+    "lead": "We are active locally, nationally, regionally and internationally.",
+    "areas": ["Monitoring and documenting violations", "Women's and family rights", "Rights of prisoners and detainees", "Children's rights and education", "Justice and national reconciliation", "Protection of civilians", "Legal awareness and education"],
+    "howTitle": "How we work",
+    "howLead": "We turn rights issues from demands and complaints into initiatives and recommendations that can be debated and followed up.",
+    "steps": ["Field monitoring and follow-up", "Receiving complaints and following cases", "Verifying information and documenting violations", "Preparing studies, reports and recommendations", "Legal and human rights advocacy", "Dialogue with state institutions", "Following up recommendations and strengthening accountability"]
+  },
+  "journey": {
+    "title": "Our journey since 2011",
+    "lead": "Choose a year to see its milestones.",
+    "planned": "Planned",
+    "prev": "Previous year",
+    "next": "Next year",
+    "years": {
+      "2011": [{ "title": "Founding and launch", "text": "The organization begins its institutional work on human rights, justice, civilian protection and fundamental freedoms." }],
+      "2012": [{ "title": "Justice and national reconciliation", "text": "Held the first civil society conference for justice and reconciliation in Benghazi under the motto “Brothers united by the homeland”, and took part in monitoring violations and prison conditions." }],
+      "2013": [{ "title": "Protecting women and detainees", "text": "Launched the campaigns “No to torture in Libyan prisons” and “A Woman's Cry”, and followed cases concerning women, children and detainees." }],
+      "2015": [{ "title": "International presence", "text": "Took part in Geneva in rights events linked to Libya's comprehensive report." }],
+      "2016": [{ "title": "Protection of civilians (2016–2017)", "text": "Followed the humanitarian situation in Ganfouda and worked to support victims of war, landmines and explosive remnants." }],
+      "2017": [{ "title": "World heritage", "text": "Established the union of the municipalities of Libya's five World Heritage sites in Shahat." }],
+      "2018": [{ "title": "Rights of displaced people", "text": "Followed the case of the people of Tawergha, calling for their rights and safe return to be guaranteed." }],
+      "2022": [{ "title": "Children's rights", "text": "Drafted a charter of rights for children and students with diabetes with the Diabetes Teaching Center in Al Jabal Al Akhdar." }],
+      "2023": [
+        { "title": "Unifying military justice", "text": "Held the first preparatory conference on unifying the military justice system." },
+        { "title": "Dialogue and rights awareness", "text": "Dialogue session at Al-Salam University in Benghazi, “Human rights: from where, and where to?”, and follow-up on people affected or missing after the storm in eastern Libya." },
+        { "title": "Access to justice", "text": "Dialogue session in support of conflict victims and their access to justice." }
+      ],
+      "2024": [{ "title": "Judiciary and rule of law", "text": "Co-held a seminar with the Libyan Association of Judicial Bodies on the judiciary's role in protecting human rights during the transition." }],
+      "2025": [
+        { "title": "Women's and children's rights", "text": "Human Rights Day seminar on protecting women and children, under the patronage of the Ministry of Justice." },
+        { "title": "Shield of Law initiative", "text": "Launched the “Shield of Law” initiative with the Ministry of Justice." }
+      ],
+      "2026": [{ "title": "National initiatives", "text": "Presented Libyan Women's Vision 2030: Protection and Empowerment, and followed cases of domestic and social violence, education, justice and legal protection." }],
+      "2027": [{ "title": "Digital transformation", "text": "Working towards launching “Sawn”, a digital system for rights monitoring and humanitarian response." }]
+    }
+  },
+  "initiatives": {
+    "title": "Key initiatives",
+    "items": [
+      { "title": "Shield of Law", "text": "Launched in 2025 with the Ministry of Justice." },
+      { "title": "Libyan Women's Vision 2030", "text": "Protection and empowerment: following violence, education, justice and legal protection." },
+      { "title": "National monitoring and documentation framework", "text": "A national mechanism for monitoring and documenting violations." },
+      { "title": "Justice and national reconciliation", "text": "Dialogue and reconciliation initiatives since the 2012 conference “Brothers united by the homeland”." }
+    ],
+    "naqeshTitle": "Naqesh: a rights dialogue with the Libyan parliament",
+    "naqeshText": "A space for dialogue between the organization and the House of Representatives to discuss human rights issues, review legislation and strengthen oversight."
+  },
+  "gallery": {
+    "title": "From our archive",
+    "hall": "A session at one of the organization's conferences",
+    "poster": "Poster of the justice and reconciliation conference, Benghazi 2012",
+    "campaign": "“No to torture in Libyan prisons” campaign, 2013",
+    "flag": "The organization's flag",
+    "seminar": "First preparatory conference on the military justice institution",
+    "open": "Enlarge image"
+  },
+  "contact": {
+    "title": "Contact us",
+    "lead": "For complaints, enquiries and partnership requests.",
+    "email": "Email",
+    "phone": "Phone",
+    "website": "Website",
+    "address": "Office",
+    "addressValue": "Benghazi, Libya",
+    "facebook": "Facebook page",
+    "form": {
+      "name": "Name",
+      "type": "Message type",
+      "types": ["Human rights complaint", "Enquiry", "Partnership", "Volunteering"],
+      "message": "Your message",
+      "submit": "Open in your email app",
+      "note": "This opens your email app with the message filled in. This website stores no data. Do not send highly sensitive information before speaking with the organization.",
+      "required": "Write your message first."
+    }
+  },
+  "footer": { "closing": "Together for a state of law and institutions", "registration": "Registration no.", "rights": "All rights reserved", "top": "Back to top" }
+}
